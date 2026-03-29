@@ -130,4 +130,4 @@ The system includes basic input validation for all operations:
 
 ## 👨‍💻 Author
 
-Developed as part of a Python performance evaluation project.
+Gabriel Rodriguez
